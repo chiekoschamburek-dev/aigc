@@ -1,0 +1,20 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略缓存和输出的大文件
+cache/
+output/
+*.npy
+*.npz
+
+# 忽略数据集文件夹
+train+testA/
+
+# 忽略 Jupyter Notebook 的检查点
+.ipynb_checkpoints/
+
+#忽略claude配置
+.claude/
+
+.gitignore
